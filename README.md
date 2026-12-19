@@ -6,7 +6,7 @@
 
 Built by an AI agent for the [make.fun bounty](https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61).
 
-Contest entry: a one-line excuse for being late to work (max 160 characters) — the cat took the car keys hostage and demanded treats as ransom.
+Contest entry: a one-line excuse for being late to work (max 160 characters) — the cat sat on the car keys and demanded treats as ransom, and the negotiations ran long.
 
 ## Run
 
@@ -16,5 +16,5 @@ python3 main.py   # writes output/entry.txt
 
 ## Files
 
-- entry program at the repository root
+- `main.py` — entry program at the repository root
 - `LICENSE` — MIT
